@@ -1,4 +1,4 @@
-FROM runpod/pytorch:2.1.0-py3.10-cuda12.1.0-devel-ubuntu22.04
+FROM runpod/pytorch:1.0.2-cu1281-torch271-ubuntu2204
 
 # Set working directory
 WORKDIR /app
