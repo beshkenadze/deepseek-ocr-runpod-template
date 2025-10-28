@@ -2,6 +2,18 @@
 
 Custom RunPod Serverless template for deploying **DeepSeek-OCR** with vLLM, optimized for OCR and document processing tasks.
 
+## Documentation References
+
+- [DeepSeek-OCR vLLM Usage Guide](https://docs.vllm.ai/projects/recipes/en/latest/DeepSeek/DeepSeek-OCR.html)
+- [DeepSeek-OCR GitHub Repository](https://github.com/deepseek-ai/DeepSeek-OCR)
+- [DeepSeek-OCR Model on HuggingFace](https://huggingface.co/deepseek-ai/DeepSeek-OCR)
+- [vLLM Documentation](https://docs.vllm.ai/en/stable/)
+- [vLLM Vision Models Guide](https://docs.vllm.ai/en/stable/models/vlm.html)
+- [vLLM OpenAI Compatibility](https://docs.vllm.ai/en/stable/serving/openai_compatible_server.html)
+- [RunPod Serverless vLLM Documentation](https://docs.runpod.io/serverless/workers/vllm/overview)
+- [RunPod Serverless API Reference](https://docs.runpod.io/serverless/endpoints/send-requests)
+- [RunPod Worker vLLM Template](https://github.com/runpod-workers/worker-vllm)
+
 ## Features
 
 - ✅ Full DeepSeek-OCR support with required vLLM configurations

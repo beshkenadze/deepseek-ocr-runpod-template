@@ -2,6 +2,15 @@
 
 Guide for testing DeepSeek-OCR locally on RTX4090 before deploying to RunPod.
 
+## Documentation References
+
+- [DeepSeek-OCR vLLM Usage Guide](https://docs.vllm.ai/projects/recipes/en/latest/DeepSeek/DeepSeek-OCR.html)
+- [DeepSeek-OCR GitHub Repository](https://github.com/deepseek-ai/DeepSeek-OCR)
+- [DeepSeek-OCR Model on HuggingFace](https://huggingface.co/deepseek-ai/DeepSeek-OCR)
+- [vLLM Documentation](https://docs.vllm.ai/en/stable/)
+- [vLLM Vision Models Guide](https://docs.vllm.ai/en/stable/models/vlm.html)
+- [RunPod Serverless Documentation](https://docs.runpod.io/serverless/workers/vllm/overview)
+
 ## System Requirements
 
 - **GPU**: RTX4090 (24GB VRAM)
