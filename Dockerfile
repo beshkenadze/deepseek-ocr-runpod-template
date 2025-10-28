@@ -14,6 +14,7 @@ COPY requirements.txt .
 # Install Python dependencies
 # Install vLLM nightly for DeepSeek-OCR support (until v0.11.1 release)
 RUN pip install --no-cache-dir -r requirements.txt && \
+    pip install --no-cache-dir hf-transfer && \
     pip install --no-cache-dir -U vllm --pre --extra-index-url https://wheels.vllm.ai/nightly
 
 # Copy handler
