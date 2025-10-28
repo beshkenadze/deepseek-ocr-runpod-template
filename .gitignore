@@ -50,3 +50,7 @@ htmlcov/
 
 # Docker
 *.tar
+.venv/*
+data/*
+.python-version
+test_*
